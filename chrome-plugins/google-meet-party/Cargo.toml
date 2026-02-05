@@ -1,0 +1,13 @@
+[package]
+name = "google-meet-party"
+version = "0.1.0"
+authors = ["Mykhailo Ziatin <mikhail.zyatin@gmail.com>"]
+edition = "2021"
+
+[[bin]]
+name = "google-meet-party"
+test = false
+bench = false
+
+[build-dependencies]
+fs_extra = "1.3.0"
